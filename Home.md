@@ -1,0 +1,2 @@
+We're team 25 in Purdue's cs307 class, and this is our project!
+We're developing HiveText, a concurrent text editor that allows developers to collaborate on plain-text files. HiveText features a consensus model for edits, where a consensus must be reached in order to commit and save changes made to a shared document. 
